@@ -12,7 +12,7 @@ export default function Header() {
                 <div className="hidden lg:block">
                     <h1 className="text-lg font-semibold text-slate-800">
                         {/* Header logic will be expanded later contextually */}
-                        Welcome to ABC Agency
+                        Welcome to VKR HR Services
                     </h1>
                 </div>
             </div>
